@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "297001422420",
+    "firebase_url": "https://pertemuan12-9ff83-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pertemuan12-9ff83",
+    "storage_bucket": "pertemuan12-9ff83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297001422420:android:0253283c4755ac609ba7c1",
+        "android_client_info": {
+          "package_name": "com.charles.p_12"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297001422420-u7hv3mv4k5m2is6fje8usjvp3oodtruq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.charles.p_12",
+            "certificate_hash": "b0058dec721b9a5978ec2a87adf0057666440e20"
+          }
+        },
+        {
+          "client_id": "297001422420-vn19lh4moboqbnbbil8s352at80a83t2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD58wqB0tmarS9q9974Gt7gxjxcrDXTAoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297001422420-vn19lh4moboqbnbbil8s352at80a83t2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
